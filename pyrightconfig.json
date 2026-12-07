@@ -1,0 +1,13 @@
+{
+  "typeCheckingMode": "basic",
+  "reportAttributeAccessIssue": "warning",
+  "reportArgumentType": "warning",
+  "reportCallIssue": "warning",
+  "reportOperatorIssue": "warning",
+  "reportPossiblyUnbound": "warning",
+  "reportOptionalMemberAccess": "warning",
+  "reportOptionalIterable": "warning",
+  "reportReturnType": "warning",
+  "reportIndexIssue": "warning",
+  "exclude": ["physionet_data", "outputs", "**/__pycache__"]
+}

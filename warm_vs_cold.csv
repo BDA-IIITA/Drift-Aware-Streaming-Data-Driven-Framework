@@ -1,0 +1,4 @@
+,Cold restart,Warm start
+Mean candidates evaluated per drift,99.0,33.0
+Mean steps to converge,250.0,250.0
+Post-drift total cost,1520.0,1520.0
